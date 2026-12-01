@@ -4,16 +4,20 @@ Downloads for PassPlan (Windows; Android coming). Website and guide: https://tro
 
 Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline.
 
-## Download
+---
+
+## For seafarers
+
+### Download
 Windows 10/11: open Releases and take the file PassPlan-Setup-x.y.z.exe. If Windows shows "Windows protected your PC", press More info, then Run anyway.
 
-## How to use
+### How to use
 1. Install and open PassPlan. The tools are grouped by duty: Passage, Position, Watchkeeping, Tides and UKC, Ship handling, Compass, Fuel and performance, Celestial.
 2. Open a tool, type your figures, read the answer and the working below it.
 3. Passage plan (Pro): import the route you exported from the ECDIS (RTZ, GPX, CSV), or type the waypoints. Add drafts and depths for the UKC of each leg. Export to Excel, or send the route to OpenCPN.
 4. Settings: Day, Dusk and Night looks, check for updates, and a switch to hide the celestial tools if the ship carries no sextant.
 
-## What it does
+### What it does
 - Passage: passage plan with map, UKC per leg and Excel export; great circle and rhumb line; ETA and speed; speed, distance, time; noon report.
 - Position: dead reckoning, cross-track distance, current and course to steer, horizon and light range.
 - Watchkeeping: radar plot (CPA, TCPA, bow crossing), true wind, dew point.
@@ -23,12 +27,29 @@ Windows 10/11: open Releases and take the file PassPlan-Setup-x.y.z.exe. If Wind
 - Fuel and performance: fuel, propeller slip, unit converter.
 - Celestial: own almanac (Sun, Moon, planets, 57 stars), sight reduction to a fix, noon latitude, Polaris, rise and set times, star identification.
 
-## Principles
+### Principles
 1. Textbook methods (Bowditch, Meeus, Admiralty NP 159), each tool tested against worked examples.
 2. Show the working, so the officer can check it.
 3. Offline at sea; nothing is sent anywhere.
 4. One payment for Pro, no subscription.
 5. A cross-check: the ship's approved equipment and publications remain the official tools.
+
+---
+
+## For developers
+
+The source code is private; this repository holds the installers only.
+
+- **Built with** Flutter (Dart) for Windows and Android from one code base, with the calculations in a separate pure-Dart package.
+- **Route engine:** rhumb lines on the WGS-84 ellipsoid (isometric latitude and meridian arc) and geodesics by Vincenty's formulae. Checked leg by leg against a real ECDIS route export (39 waypoints, 3,593.56 nm).
+- **Route files:** reads RTZ (IEC 61174), GPX, CSV and plain tables; writes RTZ, GPX, CSV and Excel. Hand-over to OpenCPN uses OpenCPN's own remote-open command.
+- **Almanac:** computed, not stored: VSOP87 for the Sun and planets, ELP 2000-82 for the Moon, Hipparcos positions for 57 navigational stars, with nutation, aberration and precession. Checked against Meeus's worked examples and the Nautical Almanac.
+- **Under-keel clearance:** Barrass squat, heel, density and survey-quality allowances, per leg.
+- **Tides:** cosine-curve interpolation and the Admiralty simplified harmonic method (NP 159).
+- **Tests:** more than 250 automated tests, with Bowditch and Meeus worked examples as references.
+- **Open-source parts by the same author:** [seafarer-route](https://github.com/Trozovka/seafarer-route) (sea route finder, Rust) and [seafarer-ais](https://github.com/Trozovka/seafarer-ais) (AIS decoder, Rust).
+
+---
 
 ## Licence
 Most tools are free. The passage plan and most celestial tools need PassPlan Pro (USD 20, one payment). The source code is not public.
