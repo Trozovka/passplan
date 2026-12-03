@@ -1,6 +1,6 @@
 # PassPlan: passage planning and bridge calculations for deck officers
 
-Downloads for PassPlan (Windows; Android coming). Website and guide: https://trozovka.github.io/passplan/ . Sister app: TrimStab (draft survey, trim and stability for bulk carriers).
+Downloads for PassPlan (Windows; Android coming). Website and guide: https://captainmunar.com/passplan/ . Sister app: TrimStab (draft survey, trim and stability for bulk carriers).
 
 Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline.
 
@@ -54,4 +54,4 @@ The source code is private; this repository holds the installers only.
 ## Licence
 Most tools are free. The passage plan and most celestial tools need PassPlan Pro (USD 20, one payment). The source code is not public.
 
-By John Winsome Munar, Master Mariner.
+By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
