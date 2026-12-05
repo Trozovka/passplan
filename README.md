@@ -1,8 +1,8 @@
 # PassPlan: passage planning and bridge calculations for deck officers
 
-Downloads for PassPlan (Windows; Android coming). Website and guide: https://captainmunar.com/passplan/ . Sister app: TrimStab (draft survey, trim and stability for bulk carriers).
+**PassPlan**, open-source software (Windows; Android coming). Website and guide: https://captainmunar.com/passplan/ . Sister app: TrimStab (draft survey, trim and stability for bulk carriers).
 
-Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline.
+Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline, open source, GPLv3.
 
 ---
 
@@ -38,7 +38,17 @@ Windows 10/11: open Releases and take the file PassPlan-Setup-x.y.z.exe. If Wind
 
 ## For developers
 
-The source code is private; this repository holds the installers only.
+The whole source code of the app is in this repository: `core/` holds the calculations (pure Dart, no user interface) and `app/` holds the Flutter app. The installers are under **Releases**.
+
+```bash
+cd core && dart pub get && dart test      # the calculations
+cd ../app && flutter pub get && flutter test
+flutter build windows                     # or: flutter build apk
+```
+
+Some of my tests compare the results with survey workbooks and passage plans from real ships. Those tests and their data files are ships' own documents, so they are not in this repository. The tests here run on their own.
+
+The licence server is not part of this repository.
 
 - **Built with** Flutter (Dart) for Windows and Android from one code base, with the calculations in a separate pure-Dart package.
 - **Route engine:** rhumb lines on the WGS-84 ellipsoid (isometric latitude and meridian arc) and geodesics by Vincenty's formulae. Checked leg by leg against a real ECDIS route export (39 waypoints, 3,593.56 nm).
@@ -52,6 +62,20 @@ The source code is private; this repository holds the installers only.
 ---
 
 ## Licence
-Most tools are free. The passage plan and most celestial tools need PassPlan Pro (USD 20, one payment). The source code is not public.
+Free: most tools. The Pro unlock (USD 20, one payment, on [captainmunar.com](https://captainmunar.com/passplan/)) adds the passage plan and most celestial tools.
+
+The code is under the GNU General Public License, version 3. See [LICENSE](LICENSE) for the full text.
+
+```
+Copyright (c) 2026 John Winsome Munar
+```
+
+In plain words: you may read, build, change and share this code. If you pass on or publish a changed version,
+you must publish your source code under the same licence and keep the copyright notice above.
+
+**Name and icon.** The licence covers the code. The name "PassPlan" and the app icon are not part of it.
+A changed version must use its own name and its own icon, so users can tell it from the original.
+
+Third-party parts keep their own licences: the IBM Plex fonts (SIL Open Font License, `app/assets/fonts/OFL.txt`), and the sea route network and port list (see `app/assets/sea/DATA-SOURCES.md`).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
