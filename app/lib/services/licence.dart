@@ -14,7 +14,7 @@ import 'package:path_provider/path_provider.dart';
 /// The token names this device (a one-way hash of the machine id), so a
 /// copied token does not work on another computer.
 const licencePublicKeyB64 = 'e9qP8NODvKc8pb-RaEyNjFFYFtS0jVrDdNUdArBSK8c';
-const licenceServerUrl = 'https://loadbook-licence.vercel.app';
+const licenceServerUrl = 'https://licence.captainmunar.com';
 const buyUrl = 'https://captainmunar.com/passplan/#buy';
 const product = 'navbook';
 

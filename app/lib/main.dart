@@ -7,7 +7,7 @@ import 'services/licence.dart';
 import 'store.dart';
 import 'ui/theme/lb_theme.dart';
 
-const appVersion = '1.6.0';
+const appVersion = '1.6.1';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

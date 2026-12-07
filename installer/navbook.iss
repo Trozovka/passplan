@@ -1,6 +1,6 @@
 ; PassPlan Windows installer (Inno Setup 6). Build: ISCC.exe navbook.iss
 #define AppName "PassPlan"
-#define AppVersion "1.6.0"
+#define AppVersion "1.6.1"
 #define Publisher "John Winsome Munar"
 #define Src "..\app\build\windows\x64\runner\Release"
 
