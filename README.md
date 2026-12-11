@@ -1,15 +1,30 @@
 # PassPlan: passage planning and bridge calculations for deck officers
 
-**PassPlan**, open-source software (Windows; Android coming). Website and guide: https://captainmunar.com/passplan/ . Sister app: TrimStab (draft survey, trim and stability for bulk carriers).
+**PassPlan**, Windows software for deck officers. Website and guide: https://captainmunar.com/passplan/ . Sister app: TrimStab (draft survey, trim and stability for bulk carriers).
 
-Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline, open source, GPLv3.
+This repository is the download page: the installers are under **Releases**.
+
+**Newest version: 1.7.0** (December 2026).
+
+Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline.
 
 ---
 
 ## For seafarers
 
-### Download
-Windows 10/11: open Releases and take the file PassPlan-Setup-x.y.z.exe. If Windows shows "Windows protected your PC", press More info, then Run anyway.
+### Download and install
+Windows 10/11: open **Releases** and take `PassPlan-Setup-1.7.0.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
+
+Install it over your old version. Your plans, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
+
+### New in 1.7.0
+- **One computer per key.** To move Pro to a new computer, enter your key on the new computer; PassPlan asks before it moves it. You can do this yourself up to 3 times in 12 months, at least 30 days apart. "Move to another computer" on the old computer (Settings, Licence) still works. Keys bought before this version keep their two computers.
+- **12 months offline.** Pro works without internet for 12 months. From 60 days before the end, Settings, Licence shows a quiet reminder to go online once.
+- **Lost your key?** A line under the key box opens the website page that sends your key again by email.
+- **Printouts carry the licence number, no name.** The Excel passage plan shows the program, version and licence number only. No name and no email.
+- When online, PassPlan checks once a day that the licence is still active. It sends only the key and a scrambled code made from the computer's ID. It never stops your work.
+
+No calculation was changed.
 
 ### How to use
 1. Install and open PassPlan. The tools are grouped by duty: Passage, Position, Watchkeeping, Tides and UKC, Ship handling, Compass, Fuel and performance, Celestial.
@@ -30,52 +45,26 @@ Windows 10/11: open Releases and take the file PassPlan-Setup-x.y.z.exe. If Wind
 ### Principles
 1. Textbook methods (Bowditch, Meeus, Admiralty NP 159), each tool tested against worked examples.
 2. Show the working, so the officer can check it.
-3. Offline at sea; nothing is sent anywhere.
+3. Offline at sea. No ship data, route or position is sent anywhere; only the daily licence check above, when online.
 4. One payment for Pro, no subscription.
 5. A cross-check: the ship's approved equipment and publications remain the official tools.
 
 ---
 
-## For developers
+## Source code and licence
 
-The whole source code of the app is in this repository: `core/` holds the calculations (pure Dart, no user interface) and `app/` holds the Flutter app. The installers are under **Releases**.
+The source code of PassPlan **up to version 1.6.1** is in this repository (the `app/`, `core/` and `installer/` folders and their history) under the GNU General Public License, version 3. That stays so: you may still read, build, change and share that code under the GPLv3. A changed version must use its own name and its own icon. The name "PassPlan" and the app icon are not part of the licence.
 
-```bash
-cd core && dart pub get && dart test      # the calculations
-cd ../app && flutter pub get && flutter test
-flutter build windows                     # or: flutter build apk
-```
-
-Some of my tests compare the results with survey workbooks and passage plans from real ships. Those tests and their data files are ships' own documents, so they are not in this repository. The tests here run on their own.
-
-The licence server is not part of this repository.
-
-- **Built with** Flutter (Dart) for Windows and Android from one code base, with the calculations in a separate pure-Dart package.
-- **Route engine:** rhumb lines on the WGS-84 ellipsoid (isometric latitude and meridian arc) and geodesics by Vincenty's formulae. Checked leg by leg against a real ECDIS route export (39 waypoints, 3,593.56 nm).
-- **Route files:** reads RTZ (IEC 61174), GPX, CSV and plain tables; writes RTZ, GPX, CSV and Excel. Hand-over to OpenCPN uses OpenCPN's own remote-open command.
-- **Almanac:** computed, not stored: VSOP87 for the Sun and planets, ELP 2000-82 for the Moon, Hipparcos positions for 57 navigational stars, with nutation, aberration and precession. Checked against Meeus's worked examples and the Nautical Almanac.
-- **Under-keel clearance:** Barrass squat, heel, density and survey-quality allowances, per leg.
-- **Tides:** cosine-curve interpolation and the Admiralty simplified harmonic method (NP 159).
-- **Tests:** more than 250 automated tests, with Bowditch and Meeus worked examples as references.
-- **Open-source parts by the same author:** [seafarer-route](https://github.com/Trozovka/seafarer-route) (sea route finder, Rust) and [seafarer-ais](https://github.com/Trozovka/seafarer-ais) (AIS decoder, Rust).
-
----
-
-## Licence
-Free: most tools. The Pro unlock (USD 20, one payment, on [captainmunar.com](https://captainmunar.com/passplan/)) adds the passage plan and most celestial tools.
-
-The code is under the GNU General Public License, version 3. See [LICENSE](LICENSE) for the full text.
+**From version 1.7.0, PassPlan is not open source.** The installers are free to download; the Pro unlock is sold on [captainmunar.com](https://captainmunar.com/passplan/). The folders here are the 1.6.1 source, not the source of the newest installer.
 
 ```
 Copyright (c) 2026 John Winsome Munar
 ```
 
-In plain words: you may read, build, change and share this code. If you pass on or publish a changed version,
-you must publish your source code under the same licence and keep the copyright notice above.
+Third-party parts keep their own licences: the IBM Plex fonts (SIL Open Font License); the sea lane network from Eurostat SeaRoute (EUPL-1.2), the coastline from Natural Earth and the port list from the NGA World Port Index (both public domain), each described in `app/assets/sea/DATA-SOURCES.md` and shipped inside the program with the EUPL text; and the open-source packages listed inside the program (Settings, About, View licenses). The sea route engine and its data converter are open source: [seafarer-route](https://github.com/Trozovka/seafarer-route).
 
-**Name and icon.** The licence covers the code. The name "PassPlan" and the app icon are not part of it.
-A changed version must use its own name and its own icon, so users can tell it from the original.
+Free: most tools. Pro adds the passage plan and most celestial tools.
 
-Third-party parts keep their own licences: the IBM Plex fonts (SIL Open Font License, `app/assets/fonts/OFL.txt`), and the sea route network and port list (see `app/assets/sea/DATA-SOURCES.md`).
+Questions: hello@captainmunar.com
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
