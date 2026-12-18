@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.7.0** (December 2026).
+**Newest version: 1.9.0** (December 2026).
 
 Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline.
 
@@ -13,9 +13,18 @@ Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC ca
 ## For seafarers
 
 ### Download and install
-Windows 10/11: open **Releases** and take `PassPlan-Setup-1.7.0.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
+Windows 10/11: open **Releases** and take `PassPlan-Setup-1.9.0.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
 
 Install it over your old version. Your plans, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
+
+### New in 1.9.0
+- **Port codes (UN/LOCODE).** Find a port by name, country or code, from the World Port Index list inside the program. You can also add the official UN/LOCODE list from a file you download yourself.
+- **AIS destination.** Pick the last port and the next port. PassPlan writes the destination line for the AIS, for example `SG KEP>NL RTM`, at most 20 characters, as IMO SN.1/Circ.244/Rev.1 recommends.
+- **Stops in Port to port.** Add ports between the two ends. Each leg and the total distance are shown.
+- **My port notes.** Your own notes for each port (berth, pilot, agent, VHF, remarks). They stay on your computer and go into Backup everything.
+- **Interpolation in a table, two ways in.** Four corner values give the value between them; a point outside the table is marked.
+- **Also new since 1.7.0:** a new look, Sun along the plan, weather tables, apparent wind with its triangle, GPX export, Backup everything and Restore.
+- New program icon.
 
 ### New in 1.7.0
 - **One computer per key.** To move Pro to a new computer, enter your key on the new computer; PassPlan asks before it moves it. You can do this yourself up to 3 times in 12 months, at least 30 days apart. "Move to another computer" on the old computer (Settings, Licence) still works. Keys bought before this version keep their two computers.
