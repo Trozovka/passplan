@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.9.0** (December 2026).
+**Newest version: 1.9.1** (December 2026).
 
 Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline.
 
@@ -13,9 +13,16 @@ Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC ca
 ## For seafarers
 
 ### Download and install
-Windows 10/11: open **Releases** and take `PassPlan-Setup-1.9.0.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
+Windows 10/11: open **Releases** and take `PassPlan-Setup-1.9.1.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
 
 Install it over your old version. Your plans, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
+
+### New in 1.9.1
+- **New version notice.** Once a day at start, PassPlan looks whether a newer version is out and tells you in one line. With no internet it stays quiet. It sends nothing but the question. You can switch it off in Settings.
+- **Move Pro when the old computer is lost.** Type your key on the new computer. If the key is still on another computer, PassPlan offers to move it and sends a 6-digit code to the email address you bought with. Type the code and Pro moves. The code is good for 24 hours. Not in your inbox? Look under Updates, Promotions or Spam. With the old computer at hand, Settings, Licence, Move to another computer still works without any code.
+- **Computer clock set back.** If the computer's date is set back more than 48 hours, Pro pauses with a plain message. Set the date right and start again; if the date is right, go online once and PassPlan puts it right by itself.
+
+No calculation was changed.
 
 ### New in 1.9.0
 - **Port codes (UN/LOCODE).** Find a port by name, country or code, from the World Port Index list inside the program. You can also add the official UN/LOCODE list from a file you download yourself.
