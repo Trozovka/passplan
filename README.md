@@ -4,18 +4,18 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.9.1** (December 2026).
+**Newest version: 1.10.0** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
-Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, offline.
+Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC calculation, squat, wheel-over, CPA TCPA, tides, compass error, sight reduction, nautical almanac, ECA, emission control area, PSSA, fuel changeover, deviation card, offline.
 
 ---
 
 ## For seafarers
 
 ### Download and install
-Windows 10/11: open **Releases** and take `PassPlan-Setup-1.9.1.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
+Windows 10/11: open **Releases** and take `PassPlan-Setup-1.10.0.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
 
 Install it over your old version. Your plans, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -25,26 +25,37 @@ Questions: hello@captainmunar.com
 1. Install and open PassPlan. The tools are grouped by duty: Passage, Position, Watchkeeping, Tides and UKC, Ship handling, Compass, Fuel and performance, Celestial.
 2. Open a tool, type your figures, read the answer and the working below it.
 3. Passage plan (Pro): import the route you exported from the ECDIS (RTZ, GPX, CSV), or type the waypoints. Add drafts and depths for the UKC of each leg. Export to Excel, or send the route to OpenCPN.
-4. Settings: Day, Dusk and Night looks, check for updates, and a switch to hide the celestial tools if the ship carries no sextant.
+4. Settings: Day and Night screens, check for updates, and a switch to hide the celestial tools if the ship carries no sextant.
 
 ### What it does
-- Passage: passage plan with map, UKC per leg and Excel export; great circle and rhumb line; ETA and speed; speed, distance, time; noon report.
+- Passage: passage plan with map, UKC per leg and Excel export; ECA, PSSA and special areas with the fuel rules along the route and the fuel changeover; great circle and rhumb line; ETA and speed; speed, distance, time; noon report.
 - Position: dead reckoning, cross-track distance, current and course to steer, horizon and light range.
 - Watchkeeping: radar plot (CPA, TCPA, bow crossing), true wind, dew point.
 - Tides and UKC: squat and UKC, tide height and time with a tidal window for your draft, tidal stream, tide by harmonic constants.
 - Ship handling: wheel-over point, advance and transfer, stopping estimate, anchoring.
-- Compass: error by azimuth or amplitude, true/magnetic/compass, deviation card.
+- Compass: error by azimuth or amplitude, true/magnetic/compass, deviation card printed on one A4 page, with a "Course to steer" working on screen.
 - Fuel and performance: fuel, propeller slip, unit converter.
 - Celestial: own almanac (Sun, Moon, planets, 57 stars), sight reduction to a fix, noon latitude, Polaris, rise and set times, star identification.
+- Printed records: Save as PDF or Print on compass error, sights and fix, noon latitude and Polaris.
 
-Free: most tools. Pro adds the passage plan and most celestial tools.
+Free: most tools. Pro adds the passage plan, the ECA, PSSA and special areas tool and most celestial tools.
 
 ### Principles
 1. Textbook methods (Bowditch, Meeus, Admiralty NP 159), each tool tested against worked examples.
 2. Show the working, so the officer can check it.
-3. Offline at sea. No ship data, route or position is sent anywhere. When online, PassPlan makes only the daily licence check (see New in 1.7.0) and, once a day, asks whether a newer version is out (see New in 1.9.1; switch in Settings).
+3. Offline at sea. No ship data, route or position is sent anywhere. When online, PassPlan makes only the daily licence check (see New in 1.7.0) and, once a day, asks whether a newer version is available (see New in 1.9.1; switch in Settings), and with Pro fetches newer area data (see New in 1.10.0).
 4. One payment for Pro, no subscription.
 5. A cross-check: the ship's approved equipment and publications remain the official tools.
+
+### New in 1.10.0
+- **ECA, PSSA and special areas (Pro).** Emission control areas, PSSAs and MARPOL special areas on a map, with a page for each area and links to the official pages. At a position you read the fuel answer: VLSFO OK, 0.10% fuel, Distillate 0.10% only, or Ask agent. Route: where your route enters and leaves each area, the fuel changeover with its distance from departure, a second route to compare, and the rules of the plan's ports. Rules that come later show their date.
+- **Check for area updates.** A copy of the area data is inside the program, so the tool works offline. With internet, the button brings newer data from the website; with Pro it also looks once a day at start. Confirm the latest rules with your agent before arrival.
+- **Deviation card.** Type the deviations from the swing. PassPlan prints the card on one A4 page: table every 15 degrees, position of correctors, call sign, flag, standard or steering compass, and signature boxes for the compass adjuster and the Master. A "Course to steer" working is on screen.
+- **Printed records.** Save as PDF or Print on compass error, sight reduction and fix, noon latitude and Latitude by Polaris: half an A4 page each, two to a sheet, with signature lines.
+- **Compass error.** A warning on a gyro error over 3 degrees or a deviation over 10 degrees.
+- **Zone time:** E and W buttons beside the longitude. **ETA:** arrival and departure marked LT; Now gives the port's local time.
+- **Dates** read "22 Feb 2027 0746 UTC" everywhere.
+- Tool icons, date and value boxes are easier to read by day and at night.
 
 ### New in 1.9.1
 - **New version notice.** Once a day at start, PassPlan looks whether a newer version is out and tells you in one line. With no internet it stays quiet. It sends nothing but the question. You can switch it off in Settings.
