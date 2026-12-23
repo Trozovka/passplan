@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.11.1** (December 2026).
+**Newest version: 1.12.0** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
@@ -15,7 +15,7 @@ Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC ca
 ## For seafarers
 
 ### Download and install
-Windows 10/11: open **Releases** and take `PassPlan-Setup-1.11.1.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
+Windows 10/11: open **Releases** and take `PassPlan-Setup-1.12.0.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
 
 Install it over your old version. Your plans, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -33,7 +33,7 @@ Questions: hello@captainmunar.com
 - Watchkeeping: radar plot (CPA, TCPA, bow crossing), true wind, dew point.
 - Tides and UKC: squat and UKC, tide height and time with a tidal window for your draft, tidal stream, tide by harmonic constants.
 - Ship handling: wheel-over point, advance and transfer, stopping estimate, anchoring.
-- Compass: error by azimuth or amplitude, true/magnetic/compass, deviation card printed on one A4 page, with a "Course to steer" working on screen.
+- Compass: error by azimuth or amplitude, true/magnetic/compass, deviation card on screen with a "Course to steer" working; the card printed on one A4 page (Pro).
 - Fuel and performance: fuel, propeller slip, unit converter.
 - Celestial: own almanac (Sun, Moon, planets, 57 stars), sight reduction to a fix, noon latitude, Polaris, rise and set times, star identification.
 - Printed records: Save as PDF or Print on compass error, sights and fix, noon latitude and Polaris.
@@ -47,10 +47,15 @@ Free: most tools. Pro adds the passage plan, the ECA, PSSA and special areas too
 4. One payment for Pro, no subscription.
 5. A cross-check: the ship's approved equipment and publications remain the official tools.
 
+### New in 1.12.0
+- **Maps: islands are now drawn.** Jamaica, Cuba, Hispaniola, Puerto Rico, Sicily, Crete, Gotland, Great Britain, Japan and the others were missing from the maps of earlier versions. The shade of an ECA or special area lies on the sea only.
+- **Printing the deviation card (Print and Save as PDF) is now part of Pro.** The card on screen, with the course to steer, stays free.
+- Sight reduction plot: the names of the bodies and "Fix" no longer lie over each other.
+
 ### New in 1.10.0
 - **ECA, PSSA and special areas (Pro).** Emission control areas, PSSAs and MARPOL special areas on a map, with a page for each area and links to the official pages. At a position you read the fuel answer: VLSFO OK, 0.10% fuel, Distillate 0.10% only, or Ask agent. Route: where your route enters and leaves each area, the fuel changeover with its distance from departure, a second route to compare, and the rules of the plan's ports. Rules that come later show their date.
 - **Check for area updates.** A copy of the area data is inside the program, so the tool works offline. With internet, the button brings newer data from the website; with Pro it also looks once a day at start. Confirm the latest rules with your agent before arrival.
-- **Deviation card.** Type the deviations from the swing. PassPlan prints the card on one A4 page: table every 15 degrees, position of correctors, call sign, flag, standard or steering compass, and signature boxes for the compass adjuster and the Master. A "Course to steer" working is on screen.
+- **Deviation card.** Type the deviations from the swing. PassPlan shows the card on screen and, with Pro since 1.12.0, prints it on one A4 page: table every 15 degrees, position of correctors, call sign, flag, standard or steering compass, and signature boxes for the compass adjuster and the Master. A "Course to steer" working is on screen.
 - **Printed records.** Save as PDF or Print on compass error, sight reduction and fix, noon latitude and Latitude by Polaris: half an A4 page each, two to a sheet, with signature lines.
 - **Compass error.** A warning on a gyro error over 3 degrees or a deviation over 10 degrees.
 - **Zone time:** E and W buttons beside the longitude. **ETA:** arrival and departure marked LT; Now gives the port's local time.
