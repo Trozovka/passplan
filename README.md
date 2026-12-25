@@ -4,7 +4,7 @@
 
 This repository is the download page: the installers are under **Releases**.
 
-**Newest version: 1.12.0** (December 2026).
+**Newest version: 1.12.1** (December 2026).
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
@@ -15,7 +15,7 @@ Keywords: passage plan software, ECDIS route to Excel, RTZ, GPX, OpenCPN, UKC ca
 ## For seafarers
 
 ### Download and install
-Windows 10/11: open **Releases** and take `PassPlan-Setup-1.12.0.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
+Windows 10/11: open **Releases** and take `PassPlan-Setup-1.12.1.exe`. If Windows shows "Windows protected your PC", press More info, then Run anyway.
 
 Install it over your old version. Your plans, settings and Pro stay; nothing to enter again. The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -46,6 +46,11 @@ Free: most tools. Pro adds the passage plan, the ECA, PSSA and special areas too
 3. Offline at sea. No ship data, route or position is sent anywhere. When online, PassPlan makes only the daily licence check (see New in 1.7.0) and, once a day, asks whether a newer version is available (see New in 1.9.1; switch in Settings), and with Pro fetches newer area data (see New in 1.10.0).
 4. One payment for Pro, no subscription.
 5. A cross-check: the ship's approved equipment and publications remain the official tools.
+
+### New in 1.12.1
+- **Mediterranean ECA with its own limits.** Cape Trafalgar to Cape Spartel in the west, the Dardanelles in the east. Three coast areas left out before are now inside.
+- **Port to port distance keeps off land** where the lanes allow it. A leg still over land is named.
+- Reverse keeps each leg's type, speed and cross-track limit. Great circle with a limiting latitude follows the composite track. True, magnetic, compass waits for both Variation and Deviation.
 
 ### New in 1.12.0
 - **Maps: islands are now drawn.** Jamaica, Cuba, Hispaniola, Puerto Rico, Sicily, Crete, Gotland, Great Britain, Japan and the others were missing from the maps of earlier versions. The shade of an ECA or special area lies on the sea only.
